@@ -49,4 +49,4 @@ protobuf==2.6.1
 cryptography==1.5.2
 idna==2.1
 paramiko==2.0.2
-pyasn1==0.1.9
+pyasn1==0.6.5
