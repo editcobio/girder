@@ -3,7 +3,7 @@ bcrypt==2.0.0
 boto==2.40.0
 cffi==1.8.3
 CherryPy==6.0.1
-Mako==1.0.4
+Mako==1.4.2
 pymongo==3.2.2
 PyYAML==3.11
 psutil==4.2.0
