@@ -47,6 +47,6 @@ protobuf==2.6.1
 
 # paramiko and dependencies (for SFTP server)
 cryptography==1.5.2
-idna==2.1
+idna==3.15
 paramiko==2.0.2
 pyasn1==0.1.9
