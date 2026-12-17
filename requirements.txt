@@ -43,7 +43,7 @@ pycparser==2.14
 MarkupSafe==0.23
 
 # dependencies of snakebite
-protobuf==2.6.1
+protobuf==5.29.6
 
 # paramiko and dependencies (for SFTP server)
 cryptography==1.5.2
