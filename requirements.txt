@@ -4,7 +4,7 @@ boto==2.40.0
 cffi==1.8.3
 CherryPy==6.0.1
 Mako==1.0.4
-pymongo==3.2.2
+pymongo==4.18.3
 PyYAML==3.11
 psutil==4.2.0
 python-dateutil==2.5.3
