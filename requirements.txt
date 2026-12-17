@@ -46,7 +46,7 @@ MarkupSafe==0.23
 protobuf==2.6.1
 
 # paramiko and dependencies (for SFTP server)
-cryptography==1.5.2
+cryptography==50.0.0
 idna==2.1
 paramiko==2.0.2
 pyasn1==0.1.9
